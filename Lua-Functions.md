@@ -22,7 +22,7 @@ Returns a shallow copy of the given table. In other words, it gives you a differ
 
 ### AND,OR,XOR,SHIFT,BIT
 
-Old bit operation functions, use [http://bitop.luajit.org/ bit.*] functions instead.
+Old bit operation functions, use [bit.*](http://bitop.luajit.org/) functions instead.
 
 # emu
 
@@ -265,7 +265,7 @@ Draws a box with (x1,y1) and (x2,y2) as opposite corners with the given color.
 
 ### string gui.gdscreenshot()
 
-Takes a screenshot and returns it as a string that can be used by the [http://lua-gd.luaforge.net/ gd library].
+Takes a screenshot and returns it as a string that can be used by the [gd library](http://lua-gd.luaforge.net/).
 
 For direct access, use _string.byte(str,offset)_. The gd image consists of a 11-byte header and each pixel is alpha,red,green,blue (1 byte each, alpha is 0 in this case) left to right then top to bottom.
 
